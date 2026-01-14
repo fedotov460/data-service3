@@ -1,0 +1,17 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: data-service3
+
+  datasource:
+    url: jdbc:postgresql://localhost:5436/lab3_db
+    username: lab3
+    password: lab3
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
